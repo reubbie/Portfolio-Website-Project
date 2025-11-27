@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reuben Portfolio Website</title>
+    <link rel="stylesheet" href="../CSS/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<!-- fixed: correct Font Awesome CDN link -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+<section class="sub-header">
+    <nav>
+        <a href="index.html"><img class="logo" src="../images/Reuben-logo.png" alt="Reuben logo"></a>
+        <div class="nav-links" id="navLinks">
+            <!-- changed: use solid prefix for control icons -->
+            <i class="fa-solid fa-times" id="closeMenu" onclick="hideMenu()"></i>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="course.html">COURSE</a></li>
+                <li><a href="blog.html">BLOG</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </div>
+        <!-- changed: use solid prefix for hamburger -->
+        <i class="fa-solid fa-bars" onclick="showMenu()"></i>
+    </nav>
+    
+<h1>Our Certificate & Online Programs for 2021 </h1>
+
+<!-- Blog Content -->
+ <section class="blog-content">
+    <div class="row">
+        <div class="blog-left">
+            <img src="../images/blog-1.jpg" alt="">
+            <h2>Our Certificate & Online Programs for 2021</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sit quam reiciendis esse, dolorem voluptatem placeat aperiam cupiditate pariatur non consectetur dignissimos possimus molestiae amet ex maiores sequi. Quo, est vero!</p>
+            <br>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Harum repellat esse quasi totam eligendi enim corporis ipsum delectus accusamus, iste aliquid, non eos nobis, nisi id debitis saepe quis nemo? </p>
+            <br>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quidem. Qui doloribus, magni cumque expedita nostrum, beatae repellendus laboriosam harum aperiam, reiciendis possimus sint! Quisquam, dicta. Laborum, magnam. Expedita, quidem quasi.</p>
+            <br>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam fugiat placeat ea distinctio. Minus, recusandae at ut nam quae repudiandae numquam assumenda, unde provident nesciunt ducimus similique rerum nemo veritatis.</p>
+
+            <div class="comment-box">
+                <h3>Leave a comment</h3>
+                <form class="comment-form">
+                    <input type="text" placeholder="Enter Name">
+                    <input type="email" placeholder="Enter Email">
+                    <textarea rows="5" placeholder="Your comment"></textarea>
+                    <button class="hero-btn red-btn">POST COMMENT</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="blog-right">
+            <h3>Post Categories</h3>
+            <div>
+                <span>Vide Coding</span>
+                <span>12</span>
+            </div>
+            <div>
+                <span>Machine Learning</span>
+                <span>15</span>
+            </div>
+            <div>
+                <span>Business Analytics</span>
+                <span>21</span>
+            </div>
+            <div>
+                <span>Data Science</span>
+                <span>18</span>
+            </div>
+            <div>
+                <span>Machine Learning</span>
+                <span>10</span>
+            </div>
+            <div>
+                <span>Computer Science</span>
+                <span>13</span>
+            </div>
+            <div>
+                <span>Programming</span>
+                <span>11</span>
+            </div>
+        </div>
+    </div>
+
+ </section>
+
+
+
+<!-- footer section -->
+<section class="footer">
+	<h4>About Us</h4>
+	<p class="p-footer">Lorem ipsum dolor sit amet, consectetur adipiscing elit. <br>Sed egestas, metus at suscipit interdum, velit nunc tincidunt nulla, ac facilisis libero nunc non massa.</p>
+	<div class="icons">
+		<!-- changed: use brand prefix for social icons -->
+		<i class="fa-brands fa-facebook"></i>
+		<i class="fa-brands fa-twitter"></i>
+		<i class="fa-brands fa-instagram"></i>
+		<i class="fa-brands fa-linkedin"></i>
+	</div>
+	<p class="p-footer">Made with <i class="fa-solid fa-heart"></i> by Reuben</p>
+</section>
+
+
+
+
+            <!---Javscript for Toggle Menu------>
+<script>
+    var navLinks = document.getElementById("navLinks");
+
+    function showMenu(){
+        navLinks.style.right = "0";
+    }
+
+    function hideMenu(){
+        navLinks.style.right = "-200px";
+    }
+</script>
+</body>
+</html>
